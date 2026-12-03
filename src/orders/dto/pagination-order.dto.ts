@@ -5,5 +5,5 @@ import { OrderStatus, OrderStatusList } from '../enum/order.enum';
 export class PaginationOrderDto extends PaginationDto {
   @IsOptional()
   @IsEnum(OrderStatusList, { message: `Valid status are ${OrderStatusList}` })
-  status: OrderStatus;
+  status?: OrderStatus;
 }
