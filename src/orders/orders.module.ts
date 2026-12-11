@@ -8,14 +8,14 @@ import { envs, ORDER_SERVICE } from 'src/config';
   providers: [],
   imports: [
     ClientsModule.register([
-      {
-        name: ORDER_SERVICE,
-        transport: Transport.TCP,
-        options: {
-          host: envs.ordersMicroserviceHost,
-          port: envs.ordersMicroservicePort,
-        },
-      },
+      // {
+      //   name: ORDER_SERVICE,
+      //   transport: Transport.TCP,
+      //   options: {
+      //     host: envs.ordersMicroserviceHost,
+      //     port: envs.ordersMicroservicePort,
+      //   },
+      // },
     ]),
   ],
 })
